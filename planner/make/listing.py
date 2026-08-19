@@ -102,7 +102,7 @@ a day links back to its week and month.
 
 ## Compatibility
 
-Tested in **GoodNotes, Notability, Penly, Noteshelf and Xodo** on iPad, Android tablets
+Built for **GoodNotes, Notability, Penly, Noteshelf and Xodo** on iPad, Android tablets
 and Windows tablets. Any PDF reader that follows internal links will navigate the book;
 you only need a handwriting app if you want to write on it. Works with Apple Pencil,
 S Pen and any active stylus your app supports.

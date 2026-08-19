@@ -208,7 +208,7 @@ def _licence_page(ctx, y):
         ("ARTWORK", ["Every cover, ornament, icon and sticker is generated",
                      "from geometric primitives by the build itself.",
                      "No third-party artwork is included anywhere."]),
-        ("TESTED IN", APPS),
+        ("BUILT FOR", APPS),
         ("SUPPORT", [SHOP_NAME, SUPPORT_EMAIL,
                      "Include the file name and a screenshot and you will",
                      "get a straight answer."]),

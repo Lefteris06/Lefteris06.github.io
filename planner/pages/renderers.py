@@ -234,7 +234,7 @@ def howto(ctx, item):
 
     bar_y = ps.y0 + 8
     ctx.box(ps.x0, bar_y, ps.cw, 34, th.c_tint, None, 4)
-    ctx.label(ps.x0 + 12, bar_y + 21, "TESTED IN", th.c_muted)
+    ctx.label(ps.x0 + 12, bar_y + 21, "BUILT FOR", th.c_muted)
     ctx.text(ps.x0 + 12, bar_y + 8, " · ".join(APPS), ps.t("small"), "ui-med", th.c_accent)
     ctx.text(ps.x1 - 12, bar_y + 12, f"{SHOP_NAME}  ·  {SUPPORT_EMAIL}", ps.t("small"), "ui",
              th.c_muted, align="r")
